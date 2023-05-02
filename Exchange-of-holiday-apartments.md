@@ -70,3 +70,25 @@ The application offers a process of verifying users by identity and photo
 In addition, the application provides a document between joint users, based on protecting the house from any damage
 
 The app provides users with the ability to rate the home and rate their experience, making the exchange more reliable and secure
+
+# Requirements
+
+## Functional requirements:
+
+• User registration and login system
+• Creating and editing a user profile
+• A secure messaging system for communication between users
+• Creation and editing of a home exchange listing
+• Feedback and rating system for users
+• The system must be activated with an Internet connection
+• Supported operating systems: Android 9 and above, iOS 12 and above
+
+## Non-functional requirements:
+
+• Platform scalability to handle high traffic
+• High availability to ensure that users can access the platform at any time
+• Strong security to protect user data and transactions
+• User-friendly interface and easy navigation
+• Fast page loading and response times
+• The app should open in less than 5 seconds
+• Three clicks is all it takes to start exploring apartments and houses on the map
