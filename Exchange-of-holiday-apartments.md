@@ -53,4 +53,20 @@ Holiday Swap       Publisher: holiday swap | החלפת בתים מסביב ה�
 <!--EndFragment-->
 </body>
 
-</html>
+#  Description of the solution
+
+The solution is the software that runs on the Android and iOS operating systems (most mobile phones) via the Internet
+The app connects people looking to exchange their homes or apartments for a vacation
+
+The app provides many basic features that guarantee the user a safe and efficient experience
+
+The application interface is simple which allows the user to browse and search for available houses and apartments on the map
+ 
+The user must create an account for identification, including information about the house or apartment and vacation times
+
+The application provides a secure chat system between users, which allows the coordination of house or apartment exchanges, which in turn provides a factor of trust and safety
+
+The application offers a process of verifying users by identity and photo
+In addition, the application provides a document between joint users, based on protecting the house from any damage
+
+The app provides users with the ability to rate the home and rate their experience, making the exchange more reliable and secure
