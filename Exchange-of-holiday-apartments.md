@@ -835,34 +835,3 @@ Holiday Swap       Publisher: holiday swap | החלפת בתים מסביב ה�
 </body>
 
 </html>
-שם	תיאור כללי	שורה תחתונה	מונחה
- GPS	אודיו	וידאו	Android	IOS	עלות	דירוג/
-הצבעות/
-הורדות
-HomeExchange
-[www.homeexchange.com](http://www.homeexchange.com/)
-	החלפת בתים מסביב העולם
-אפשרות לשימוש בנקודות במקום החלפה עם בית	אפליקציה מעולה ושלמה אבל לא מתחרה בנישה של המוצר שלנו 	✅	❌	❌	✅	✅	חינם	4.9/
-5000/
-100000+
-House Exchange
-
-101 smart	החלפת בתים מסביב העולם
-	האפליקציה לא עושה משהו מתוחכם 
-לא מתחרה בנישה של המוצר שלנו	❌	❌	❌	✅	✅	חינם	2.3/
-122/
-10000+
-Swaplet – home exchange
-
-Publisher: SWAPLET 
-
-	החלפת בתים מסביב העולם
-	אפליקציה יש בה באגים 
-לא בטוח לשימוש	❌	✅	❌	✅	✅	חינם	4.4/
-34/
-5000+
-[Holiday](https://www.izi.travel/en) Swap
-
-Publisher: holiday swap	החלפת בתים מסביב העולם	אפליקציה יש בה  הרבה באגים 	❌	❌	❌	✅	✅	חינם	[2.6/](https://www.izi.travel/en)
-2000/
-500000+
